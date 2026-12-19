@@ -1,0 +1,6 @@
+{
+  "name": "RelayChat",
+  "description": "Real-time chatting application backend powered by Node.js, Express.js, and Socket.IO supporting text messages, voice messages, video clips, and WebRTC audio/video calls, with complete documentation and a live test client.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
